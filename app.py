@@ -66,6 +66,3 @@ if st.button("Buat MP3", type="primary", disabled=not narasi.strip()):
         except Exception as e:
             st.error(f"Gagal membuat audio: {e}")
 
-pip install streamlit edge-tts
-streamlit run app.py
-
